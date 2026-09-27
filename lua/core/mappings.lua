@@ -19,8 +19,8 @@ vim.keymap.set("n", "<leader>s", [[:%s/\<<C-r><C-w>\>/<C-r><C-w>/gI<Left><Left><
 vim.keymap.set("n", "<C-d>", "<C-d>zz")
 vim.keymap.set("n", "<C-u>", "<C-u>zz")
 vim.keymap.set("n", "*", ":let @/='\\<' . expand('<cword>') . '\\>' | set hlsearch<CR>")
-vim.keymap.set("n", "y<C-f>", function() -- copy relative path to file
-	vim.fn.setreg("+", vim.fn.expand("%"))
+vim.keymap.set("n", "y<C-f>", function() -- copy relative path to file with line number
+	vim.fn.setreg("+", vim.fn.expand("%") .. ":" .. vim.fn.line("."))
 end)
 vim.keymap.set("n", "=s", snacks.picker.spelling)
 for i = 1, 9 do
