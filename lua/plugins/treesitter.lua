@@ -2,6 +2,12 @@ require("nvim-treesitter").setup({
 	install_dir = vim.fn.stdpath("data") .. "/site",
 })
 
+vim.filetype.add({
+	extension = {
+		tact = "tact",
+	},
+})
+
 require("nvim-treesitter").install({
 	"javascript",
 	"typescript",
