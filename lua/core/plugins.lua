@@ -103,6 +103,9 @@ require("lazy").setup({
 		---@type snacks.Config
 		opts = snacksOpts,
 	},
+	{
+		"brookhong/foyer.nvim",
+	},
 }, {
 	defaults = {
 		lazy = true,

@@ -4,6 +4,7 @@ local obsidian = require("plugins.obsidian-nvim")
 local neocodeium = require("neocodeium")
 local snacks = require("snacks")
 local smart_splits = require("smart-splits")
+local foyer = require("foyer")
 
 local is_fullscreen = false
 
@@ -186,4 +187,7 @@ vim.keymap.set("v", "sa'", "<esc>`>a'<esc>`<i'<esc>")
 vim.keymap.set("v", "sa`", "<esc>`>a`<esc>`<i`<esc>")
 vim.keymap.set("v", "sa*", "<esc>`>a**<esc>`<i**<esc>")
 
+-- Foyer
+vim.keymap.set({ "n", "v" }, "<leader>a", foyer.prompt, { desc = "Prompt a picked terminal" })
+vim.keymap.set("n", "<leader>af", foyer.toggle_full_size, { desc = "Toggle full-size window" })
 vim.keymap.set("t", "<Esc>", [[<C-\><C-n>]], { desc = "Exit terminal mode" })
