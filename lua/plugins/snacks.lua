@@ -9,6 +9,21 @@ return {
 			},
 			explorer = {
 				auto_close = true,
+				-- centered float (not fullscreen) so deeply nested paths fit
+				layout = {
+					preview = false,
+					layout = {
+						box = "vertical",
+						backdrop = false,
+						width = 0.5,
+						height = 0.8,
+						border = "rounded",
+						title = "{title} {live} {flags}",
+						title_pos = "center",
+						{ win = "input", height = 1, border = "bottom" },
+						{ win = "list", border = "none" },
+					},
+				},
 				hidden = true,
 				ignored = true,
 				actions = {
